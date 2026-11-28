@@ -1,0 +1,30 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+   color: darkgreen;
+    font-size: 18px;
+}
+
+img {
+    max-width: 300px;
+    display: block;
+    margin: auto;
+    border: 3px solid navy;
+   
+}
+
+ul {
+  background-color: lightgray;
+    padding: 20px 40px;
+    width: 200px;
+    margin: auto;
+}
